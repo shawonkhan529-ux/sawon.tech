@@ -40,6 +40,13 @@ Contact: shawonkhan529@gmail.com, WhatsApp +8801790734412
 - [Bounce rescue](https://sawon.tech/bounce-rescue.html): an n8n workflow that finds the right address after a bounce, asks once and sends the mail again
 - [AI automation](https://sawon.tech/ai-automation.html): an n8n workflow to try to break, with its test report
 
+## Services
+
+- [White-label n8n developer](https://sawon.tech/n8n-developer.html): n8n workflows with AI, built or repaired under the agency's brand, each with a test report, from $40
+- [SaaS MVP developer](https://sawon.tech/saas-mvp-developer.html): accounts, plans, billing, an API and an admin panel, put online and handed over; a feature from $60, a small app from $120
+- [White-label Chrome extension developer](https://sawon.tech/chrome-extension-developer.html): Manifest V3 extensions with side panels, page checks and AI, from $60
+- [White-label WordPress developer](https://sawon.tech/white-label-wordpress-developer.html): block themes, custom plugins, Elementor pages and fixes under the agency's brand, a fix from $40
+
 ## Blog
 
 - [Blog](https://sawon.tech/blog/): practical articles from his own work, with tested code

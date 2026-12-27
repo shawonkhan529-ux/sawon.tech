@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sawon.tech/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://sawon.tech/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sawon.tech/case-studies.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sawon.tech/vexovix.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sawon.tech/projects.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sawon.tech/fixraw.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sawon.tech/ai-automation.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sawon.tech/bounce-rescue.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sawon.tech/n8n-developer.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sawon.tech/saas-mvp-developer.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sawon.tech/chrome-extension-developer.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sawon.tech/white-label-wordpress-developer.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sawon.tech/blog/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sawon.tech/blog/validate-ai-output-n8n.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sawon.tech/blog/idle-time-employee-tracking-software.html</loc><lastmod>2026-12-27</lastmod></url>

@@ -32,28 +32,28 @@ Contact: shawonkhan529@gmail.com, WhatsApp +8801790734412
 
 ## Portfolio
 
-- [Home](https://portfolio.sawon.tech/): kinds of work, selected work, services, Lab, prices and FAQ
-- [Fixraw case study](https://portfolio.sawon.tech/fixraw.html): problem, approach and verified result of a live run
-- [All 55 projects](https://portfolio.sawon.tech/projects.html): every project with its status
-- [Case studies and videos](https://portfolio.sawon.tech/case-studies.html): screenshots and walkthroughs
-- [VEXOVIX catalog](https://portfolio.sawon.tech/vexovix.html): 58 products, 45 WordPress block themes, 7 plugins and 6 UI kits
-- [AI automation](https://portfolio.sawon.tech/ai-automation.html): an n8n workflow to try to break, with its test report
+- [Home](https://sawon.tech/): kinds of work, selected work, services, Lab, prices and FAQ
+- [Fixraw case study](https://sawon.tech/fixraw.html): problem, approach and verified result of a live run
+- [All 55 projects](https://sawon.tech/projects.html): every project with its status
+- [Case studies and videos](https://sawon.tech/case-studies.html): screenshots and walkthroughs
+- [VEXOVIX catalog](https://sawon.tech/vexovix.html): 58 products, 45 WordPress block themes, 7 plugins and 6 UI kits
+- [AI automation](https://sawon.tech/ai-automation.html): an n8n workflow to try to break, with its test report
 
 ## Blog
 
-- [Blog](https://portfolio.sawon.tech/blog/): practical articles from his own work, with tested code
-- [How to validate AI output in n8n and add human approval](https://portfolio.sawon.tech/blog/validate-ai-output-n8n.html): Four checks around an LLM in n8n, a person for the unclear cases, and five fixes before it goes live. Tested by breaking it: 14 cases, free workflows to copy.
-- [How to calculate idle time in employee tracking software](https://portfolio.sawon.tech/blog/idle-time-employee-tracking-software.html): How to count idle time, app usage and gaps so the hours add up and stay fair to the person. With tested code, from an attendance system used every working day.
-- [Email verification results: what valid, catch-all and unknown mean](https://portfolio.sawon.tech/blog/email-verification-results-explained.html): What valid, invalid, catch-all and unknown mean in an email verifier, what to do with each one, and the rule behind the labels, from the person who built one.
-- [MCP tool design: 6 rules so AI assistants pick the right tool](https://portfolio.sawon.tech/blog/mcp-tool-design.html): Why Claude or ChatGPT picks the wrong tool on an MCP server, and six rules for names, descriptions, limits and answers that fix it. With a small tested server.
-- [How to stop duplicate webhooks, orders and form entries](https://portfolio.sawon.tech/blog/stop-duplicate-webhooks.html): You can't stop a webhook from arriving twice, but you can make the second one harmless: one event ID and one database rule. Tested code for apps, webhooks and n8n.
-- [How to check product photos for a white background and size](https://portfolio.sawon.tech/blog/product-photo-white-background-check.html): Three checks that catch refused product photos before upload: white background, the 85% size rule and centring. Plain JavaScript, and the photo stays on the computer.
-- [WooCommerce checkout validation not working? Check the block](https://portfolio.sawon.tech/blog/woocommerce-checkout-block-validation.html): The WooCommerce Checkout block never calls the classic validation hook. How to tell which checkout a shop uses, code for both, and why an outage must not stop orders.
-- [Chrome extension permissions: how to ask for less](https://portfolio.sawon.tech/blog/chrome-extension-permissions.html): Avoid the "all websites" warning: activeTab for one page, optional access for one site, and storage that survives a stopped worker. Tested Manifest V3 code.
-- [Can ChatGPT read your website? Check what AI crawlers get](https://portfolio.sawon.tech/blog/can-ai-crawlers-read-your-website.html): Many AI crawlers run no JavaScript, so text added by a script is missing for them. A one-minute check with a free script, and what it found on my own site.
-- [How to check a Reel, Short or TikTok video before you post it](https://portfolio.sawon.tech/blog/check-vertical-video-before-posting.html): Black frames, quiet sound, wrong shape: seven faults a free FFmpeg script finds in a vertical video before the client does, and four that need your eyes.
-- [How to quality check a batch of product photos before delivery](https://portfolio.sawon.tech/blog/product-photo-batch-quality-check.html): Missing photos, wrong names, damaged files and copies: a read-only Python script that compares a folder with the client's order before you deliver it.
-- [WordPress block themes for clients: easy to edit, hard to break](https://portfolio.sawon.tech/blog/wordpress-block-theme-client-editing.html): Decide what a client can change in WordPress: one brand colour in theme.json, a few text sizes, and patterns locked to their content. Tested sample theme.
+- [Blog](https://sawon.tech/blog/): practical articles from his own work, with tested code
+- [How to validate AI output in n8n and add human approval](https://sawon.tech/blog/validate-ai-output-n8n.html): Four checks around an LLM in n8n, a person for the unclear cases, and five fixes before it goes live. Tested by breaking it: 14 cases, free workflows to copy.
+- [How to calculate idle time in employee tracking software](https://sawon.tech/blog/idle-time-employee-tracking-software.html): How to count idle time, app usage and gaps so the hours add up and stay fair to the person. With tested code, from an attendance system used every working day.
+- [Email verification results: what valid, catch-all and unknown mean](https://sawon.tech/blog/email-verification-results-explained.html): What valid, invalid, catch-all and unknown mean in an email verifier, what to do with each one, and the rule behind the labels, from the person who built one.
+- [MCP tool design: 6 rules so AI assistants pick the right tool](https://sawon.tech/blog/mcp-tool-design.html): Why Claude or ChatGPT picks the wrong tool on an MCP server, and six rules for names, descriptions, limits and answers that fix it. With a small tested server.
+- [How to stop duplicate webhooks, orders and form entries](https://sawon.tech/blog/stop-duplicate-webhooks.html): You can't stop a webhook from arriving twice, but you can make the second one harmless: one event ID and one database rule. Tested code for apps, webhooks and n8n.
+- [How to check product photos for a white background and size](https://sawon.tech/blog/product-photo-white-background-check.html): Three checks that catch refused product photos before upload: white background, the 85% size rule and centring. Plain JavaScript, and the photo stays on the computer.
+- [WooCommerce checkout validation not working? Check the block](https://sawon.tech/blog/woocommerce-checkout-block-validation.html): The WooCommerce Checkout block never calls the classic validation hook. How to tell which checkout a shop uses, code for both, and why an outage must not stop orders.
+- [Chrome extension permissions: how to ask for less](https://sawon.tech/blog/chrome-extension-permissions.html): Avoid the "all websites" warning: activeTab for one page, optional access for one site, and storage that survives a stopped worker. Tested Manifest V3 code.
+- [Can ChatGPT read your website? Check what AI crawlers get](https://sawon.tech/blog/can-ai-crawlers-read-your-website.html): Many AI crawlers run no JavaScript, so text added by a script is missing for them. A one-minute check with a free script, and what it found on my own site.
+- [How to check a Reel, Short or TikTok video before you post it](https://sawon.tech/blog/check-vertical-video-before-posting.html): Black frames, quiet sound, wrong shape: seven faults a free FFmpeg script finds in a vertical video before the client does, and four that need your eyes.
+- [How to quality check a batch of product photos before delivery](https://sawon.tech/blog/product-photo-batch-quality-check.html): Missing photos, wrong names, damaged files and copies: a read-only Python script that compares a folder with the client's order before you deliver it.
+- [WordPress block themes for clients: easy to edit, hard to break](https://sawon.tech/blog/wordpress-block-theme-client-editing.html): Decide what a client can change in WordPress: one brand colour in theme.json, a few text sizes, and patterns locked to their content. Tested sample theme.
 
 ## Live products he built
 

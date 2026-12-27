@@ -1,6 +1,6 @@
 # Shawon (Shonwor H.) · White-label developer for agencies
 
-### 👉 [Open the portfolio: 55 projects, live products and case studies](https://portfolio.sawon.tech/)
+### 👉 [Open the portfolio: 55 projects, live products and case studies](https://sawon.tech/)
 
 Web and software developer from Bangladesh. I've worked in IT for 8 years, at **Saffat IT**, and I design and build for international clients, mostly in the US and UK: websites, 3D pages, WordPress themes and plugins, online stores, SaaS products, Chrome extensions, PC and office software, and n8n automations. I do both the UI/UX design and the code, and I deploy what I build.
 
@@ -15,28 +15,28 @@ Web and software developer from Bangladesh. I've worked in IT for 8 years, at **
 | **ColorVix Photo Checker** | Free product photo checker with 25+ checks, a browser photo studio and AI Photo Fix | [colorvix.com/photo-checker](https://colorvix.com/photo-checker/) |
 | **ClipsEdit Video Checker** | Scores short videos in the browser: 12 checks, 11 one-click fixes, plus a timeline editor | [clipsedit.com/video-checker](https://clipsedit.com/video-checker/) |
 | **ColorVix landing page** | One-page agency site with a drag-to-compare hero and a live retouch lab | [colorvix.com/landing](https://colorvix.com/landing/) |
-| **VEXOVIX** | Theme store: 58 products (45 block themes, 7 plugins and 6 UI kits) with live demos | [vexovix.com](https://vexovix.com) · [catalog](https://portfolio.sawon.tech/vexovix.html) |
+| **VEXOVIX** | Theme store: 58 products (45 block themes, 7 plugins and 6 UI kits) with live demos | [vexovix.com](https://vexovix.com) · [catalog](https://sawon.tech/vexovix.html) |
 | **NOORAIA** | Fashion store with 211 products, cash on delivery, bKash and Nagad | [nooraia.com](https://nooraia.com) |
 | **LeadRadar Pro** | Lead-generation Chrome extension with signed licence keys | [saffatit.com/lead](https://saffatit.com/lead/) |
 
-▶ [Case studies with screenshots and two video walkthroughs](https://portfolio.sawon.tech/case-studies.html)
+▶ [Case studies with screenshots and two video walkthroughs](https://sawon.tech/case-studies.html)
 
 ## Articles
 
-- [How to validate AI output in n8n and add human approval](https://portfolio.sawon.tech/blog/validate-ai-output-n8n.html)
-- [How to calculate idle time in employee tracking software](https://portfolio.sawon.tech/blog/idle-time-employee-tracking-software.html)
-- [Email verification results: what valid, catch-all and unknown mean](https://portfolio.sawon.tech/blog/email-verification-results-explained.html)
-- [MCP tool design: 6 rules so AI assistants pick the right tool](https://portfolio.sawon.tech/blog/mcp-tool-design.html)
-- [How to stop duplicate webhooks, orders and form entries](https://portfolio.sawon.tech/blog/stop-duplicate-webhooks.html)
-- [How to check product photos for a white background and size](https://portfolio.sawon.tech/blog/product-photo-white-background-check.html)
-- [WooCommerce checkout validation not working? Check the block](https://portfolio.sawon.tech/blog/woocommerce-checkout-block-validation.html)
-- [Chrome extension permissions: how to ask for less](https://portfolio.sawon.tech/blog/chrome-extension-permissions.html)
-- [Can ChatGPT read your website? Check what AI crawlers get](https://portfolio.sawon.tech/blog/can-ai-crawlers-read-your-website.html)
-- [How to check a Reel, Short or TikTok video before you post it](https://portfolio.sawon.tech/blog/check-vertical-video-before-posting.html)
-- [How to quality check a batch of product photos before delivery](https://portfolio.sawon.tech/blog/product-photo-batch-quality-check.html)
-- [WordPress block themes for clients: easy to edit, hard to break](https://portfolio.sawon.tech/blog/wordpress-block-theme-client-editing.html)
+- [How to validate AI output in n8n and add human approval](https://sawon.tech/blog/validate-ai-output-n8n.html)
+- [How to calculate idle time in employee tracking software](https://sawon.tech/blog/idle-time-employee-tracking-software.html)
+- [Email verification results: what valid, catch-all and unknown mean](https://sawon.tech/blog/email-verification-results-explained.html)
+- [MCP tool design: 6 rules so AI assistants pick the right tool](https://sawon.tech/blog/mcp-tool-design.html)
+- [How to stop duplicate webhooks, orders and form entries](https://sawon.tech/blog/stop-duplicate-webhooks.html)
+- [How to check product photos for a white background and size](https://sawon.tech/blog/product-photo-white-background-check.html)
+- [WooCommerce checkout validation not working? Check the block](https://sawon.tech/blog/woocommerce-checkout-block-validation.html)
+- [Chrome extension permissions: how to ask for less](https://sawon.tech/blog/chrome-extension-permissions.html)
+- [Can ChatGPT read your website? Check what AI crawlers get](https://sawon.tech/blog/can-ai-crawlers-read-your-website.html)
+- [How to check a Reel, Short or TikTok video before you post it](https://sawon.tech/blog/check-vertical-video-before-posting.html)
+- [How to quality check a batch of product photos before delivery](https://sawon.tech/blog/product-photo-batch-quality-check.html)
+- [WordPress block themes for clients: easy to edit, hard to break](https://sawon.tech/blog/wordpress-block-theme-client-editing.html)
 
-All of them are on [the blog](https://portfolio.sawon.tech/blog/). Some are also on [dev.to](https://dev.to/sawon_akhonnisho_39cb825).
+All of them are on [the blog](https://sawon.tech/blog/). Some are also on [dev.to](https://dev.to/sawon_akhonnisho_39cb825).
 
 ## What I build
 

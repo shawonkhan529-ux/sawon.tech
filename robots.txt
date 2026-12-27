@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio.sawon.tech/sitemap.xml
+Sitemap: https://sawon.tech/sitemap.xml

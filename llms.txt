@@ -34,9 +34,10 @@ Contact: shawonkhan529@gmail.com, WhatsApp +8801790734412
 
 - [Home](https://sawon.tech/): kinds of work, selected work, services, Lab, prices and FAQ
 - [Fixraw case study](https://sawon.tech/fixraw.html): problem, approach and verified result of a live run
-- [All 55 projects](https://sawon.tech/projects.html): every project with its status
+- [All 56 projects](https://sawon.tech/projects.html): every project with its status
 - [Case studies and videos](https://sawon.tech/case-studies.html): screenshots and walkthroughs
 - [VEXOVIX catalog](https://sawon.tech/vexovix.html): 58 products, 45 WordPress block themes, 7 plugins and 6 UI kits
+- [Bounce rescue](https://sawon.tech/bounce-rescue.html): an n8n workflow that finds the right address after a bounce, asks once and sends the mail again
 - [AI automation](https://sawon.tech/ai-automation.html): an n8n workflow to try to break, with its test report
 
 ## Blog

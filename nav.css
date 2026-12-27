@@ -21,3 +21,6 @@
 @media(max-width:1079px){#sitehead .sh-nav,#sitehead .sh-cta{display:none}#sitehead .sh-menu{display:block}}
 @media(max-width:760px){#sitehead .sh-in{width:calc(100% - 36px);height:66px}#sitehead .sh-logo svg{height:35px!important}}
 @media print{#sitehead{position:static}}
+footer nav .logos{display:flex;flex-wrap:wrap;gap:12px 26px;flex:1 0 100%;margin-top:10px}
+footer nav .logos a{display:inline-flex;align-items:center;gap:10px;min-height:36px}
+footer nav .logos img{box-sizing:border-box;width:34px;height:34px;padding:4px;border-radius:9px;background:#fff;object-fit:contain;flex:none}

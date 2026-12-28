@@ -1,6 +1,6 @@
 # Shawon (Shonwor H.) · White-label developer for agencies
 
-### 👉 [Open the portfolio: 56 projects, live products and case studies](https://sawon.tech/)
+### 👉 [Open the portfolio: 64 projects, live products and case studies](https://sawon.tech/)
 
 Web and software developer from Bangladesh. I've worked in IT for 8 years, at **Saffat IT**, and I design and build for international clients, mostly in the US and UK: websites, 3D pages, WordPress themes and plugins, online stores, SaaS products, Chrome extensions, PC and office software, and n8n automations. I do both the UI/UX design and the code, and I deploy what I build.
 

@@ -11,6 +11,9 @@ Starting prices (USD, December 2026): fix or automation from $40, tool or extens
 Time zone: Bangladesh (GMT+6), which overlaps with UK mornings and Australian afternoons; contact in writing, by email or WhatsApp; replies within 6 hours on weekdays.
 Contact: shawonkhan529@gmail.com, WhatsApp +8801790734412
 
+About page, with tests a visitor can run and all finished work by kind: https://sawon.tech/about.html
+Facts in plain text: https://sawon.tech/shawon.md
+
 ## Hire him to
 
 - Build a website or a landing page: Design, code and launch. Proof: ColorVix landing page, live.
@@ -20,7 +23,7 @@ Contact: shawonkhan529@gmail.com, WhatsApp +8801790734412
 - Make a WordPress theme, plugin or template: Block themes, plugins, Elementor. Proof: 45 block themes and 7 plugins on VEXOVIX.
 - Build an online store: Cart, order tracking, invoices. Proof: NOORAIA, live with 211 products.
 - Build a SaaS with accounts, plans and an API: React, Next.js, Node.js, PHP. Proof: Truzelo and Fixraw, both live.
-- Build a Chrome extension: Manifest V3, side panels, AI. Proof: 10 extensions built, including AI Client Finder, and one in development.
+- Build a Chrome extension: Manifest V3, side panels, AI. Proof: 14 extensions built, including AI Client Finder, and one in development.
 - Build custom Windows software or an Android app: Windows, Android, PWA, Electron. Proof: SAFFAT Attendance runs on Windows apps at the company today.
 - Build office management software: Attendance, tasks, reports. Proof: SAFFAT Attendance in daily use at Saffat IT.
 - Fix a site's SEO and AI-search visibility: Audits, fixes, llms.txt. Proof: Fixraw took a live site from 77 to 88.
@@ -34,10 +37,12 @@ Contact: shawonkhan529@gmail.com, WhatsApp +8801790734412
 
 - [Home](https://sawon.tech/): kinds of work, selected work, services, Lab, prices and FAQ
 - [Fixraw case study](https://sawon.tech/fixraw.html): problem, approach and verified result of a live run
-- [All 56 projects](https://sawon.tech/projects.html): every project with its status
+- [All 64 projects](https://sawon.tech/projects.html): every project with its status
 - [Case studies and videos](https://sawon.tech/case-studies.html): screenshots and walkthroughs
 - [VEXOVIX catalog](https://sawon.tech/vexovix.html): 58 products, 45 WordPress block themes, 7 plugins and 6 UI kits
 - [Bounce rescue](https://sawon.tech/bounce-rescue.html): an n8n workflow that finds the right address after a bounce, asks once and sends the mail again
+- [AI mail guard](https://sawon.tech/mail-guard.html): an n8n workflow that checks every email an AI agent wants to send
+- [Contact form monitor](https://sawon.tech/form-monitor.html): an n8n workflow that checks a contact form until the mail arrives, and names the step that failed
 - [AI automation](https://sawon.tech/ai-automation.html): an n8n workflow to try to break, with its test report
 
 ## Services

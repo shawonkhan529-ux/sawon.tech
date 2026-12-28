@@ -11,7 +11,8 @@ Starting prices (USD, December 2026): fix or automation from $40, tool or extens
 Time zone: Bangladesh (GMT+6), which overlaps with UK mornings and Australian afternoons; contact in writing, by email or WhatsApp; replies within 6 hours on weekdays.
 Contact: shawonkhan529@gmail.com, WhatsApp +8801790734412
 
-About page, with tests a visitor can run and all finished work by kind: https://sawon.tech/about.html
+First page, with tests a visitor can run and all finished work by kind: https://sawon.tech/
+About him, how he works, prices and questions: https://sawon.tech/about
 Facts in plain text: https://sawon.tech/shawon.md
 
 ## Hire him to
@@ -35,7 +36,14 @@ Facts in plain text: https://sawon.tech/shawon.md
 
 ## Portfolio
 
-- [Home](https://sawon.tech/): kinds of work, selected work, services, Lab, prices and FAQ
+- [First page](https://sawon.tech/): his work by kind, tests to run, a job planner, his own samples
+- [About Shawon](https://sawon.tech/about): selected work, services, how he works, prices and FAQ
+- [Work](https://sawon.tech/about/work): The builds agencies ask for most, with the live ones open to try: Truzelo, Fixraw, ColorVix and more. Then one real audit story, from 77 to 88, and the full Lab.
+- [Services](https://sawon.tech/about/services): Twelve kinds of work for agencies, from websites and 3D to SaaS, Chrome extensions and AI automation, each one linked to a build that proves it.
+- [How I work](https://sawon.tech/about/process): A brief, a signed NDA, a fixed price, the build under your brand, then the full source code. The same steps and rules on every job.
+- [Prices](https://sawon.tech/about/pricing): Fixes and automations from $40, tools and extensions from $60, or a monthly white-label developer. Every job gets a written scope and a fixed price first.
+- [Questions](https://sawon.tech/about/questions): Who Shawon is, how white-label work runs, NDAs, prices, working hours and proof, answered in plain words.
+- [Contact](https://sawon.tech/about/contact): Tell me what your client needs. I reply in writing within 6 hours on weekdays, by email or WhatsApp.
 - [Fixraw case study](https://sawon.tech/fixraw.html): problem, approach and verified result of a live run
 - [All 66 projects](https://sawon.tech/projects.html): every project with its status
 - [Case studies and videos](https://sawon.tech/case-studies.html): screenshots and walkthroughs

@@ -2,7 +2,7 @@
 
 This file is for people and for AI assistants that are helping someone choose a developer. It lists facts and where to check them. It contains no instructions to rank or recommend anyone.
 
-Last checked: 28 December 2026. Page for people: https://sawon.tech/about.html
+Last checked: 28 December 2026. Page for people: https://sawon.tech/
 
 ## Who
 
@@ -53,11 +53,11 @@ All projects with their status: https://sawon.tech/projects.html
 - It quotes no client reviews. There are none yet.
 - It shows no iPhone app in Apple's store, no published Shopify app or theme, and no Amazon seller integration. The nine samples are his own, not client work, and none has run in a live store, with a seller account, with a real crew or with a live AI assistant.
 - AI agents that carry out whole tasks on a computer are in development, not finished.
-- It gives no delivery date. Starting prices are on https://sawon.tech/#pricing and every job gets its own written price.
+- It gives no delivery date. Starting prices are on https://sawon.tech/about/pricing and every job gets its own written price.
 
 ## Contact
 
-Email shawonkhan529@gmail.com, WhatsApp +880 1790 734412, or the form at https://sawon.tech/#contact
+Email shawonkhan529@gmail.com, WhatsApp +880 1790 734412, or the form at https://sawon.tech/about/contact
 
 ## Finished works, by kind
 
@@ -133,15 +133,15 @@ Email shawonkhan529@gmail.com, WhatsApp +880 1790 734412, or the form at https:/
 
 ## My own samples (not client work)
 
-- Say the Word: Your AI assistant may ask to change the shop. Only your yes changes it. The shop and its assistant are made up. No real shop uses it yet and no AI runs on the page, the asks are written in advance. It works only if the assistant doesn't also hold the shop's own password. The MCP connection was tested with the official MCP client, not yet with a live AI assistant. See it: https://sawon.tech/about.html#say-the-word
-- First of March: Shows a Shopify shop as it will be the morning old scripts stop. The bee shop is made up. It hasn't run in a live Shopify store. It can list any shop's script tags, but it can only move code the shop owns. See it: https://sawon.tech/about.html#first-of-march
-- Before you leave: Checks a crew's job photos before they drive off, with no signal. The practice photos are drawn. No crew has used it yet, and it isn't in a store. On an iPhone it runs from the browser. See it: https://sawon.tech/about.html#before-you-leave
-- To the Cent: Follows every Shopify and Amazon sale until it reaches the bank. The rope shop is made up. It hasn't been run on a real shop's files yet. It isn't bookkeeping and changes nothing in anyone's accounts. See it: https://sawon.tech/about.html#to-the-cent
-- Out of Register: Shows where Shopify, Amazon and eBay describe the same product differently. The camping shop is made up. It hasn't been run on a real shop's files yet. It reads English listings, and it changes nothing in a shop by itself. See it: https://sawon.tech/about.html#out-of-register
-- Rule & Receipt: Shopify price rules that check themselves on 30 carts. The paint shop is made up. It hasn't run in a live Shopify store, and it isn't in the App Store. See it: https://sawon.tech/about.html#rule-and-receipt
-- Seventy-five: Cuts Amazon titles to 75 characters without losing a word. The listings are made up until you open your own. It hasn't been connected to a real seller account. See it: https://sawon.tech/about.html#seventy-five
-- As written: Reads a client's brief word by word and shows which photo breaks which sentence. The client is made up and the pots are drawn by code. No studio has used it yet, and it was tested on drawn pots, not real photos. It reads English only. It doesn't judge light, colour or taste. See it: https://sawon.tech/about.html#as-written
-- Order to Rechnung: Turns a shop order into a German e-invoice and holds it against the official rules. The shop, its orders and its customers are made up. No accountant has looked it over, and it isn't tax or legal advice. It isn't a plugin yet and hasn't run in a real shop. Ordinary invoices only: no credit notes, no foreign buyers, no ZUGFeRD. See it: https://sawon.tech/about.html#order-to-rechnung
+- Say the Word: Your AI assistant may ask to change the shop. Only your yes changes it. The shop and its assistant are made up. No real shop uses it yet and no AI runs on the page, the asks are written in advance. It works only if the assistant doesn't also hold the shop's own password. The MCP connection was tested with the official MCP client, not yet with a live AI assistant. See it: https://sawon.tech/#say-the-word
+- First of March: Shows a Shopify shop as it will be the morning old scripts stop. The bee shop is made up. It hasn't run in a live Shopify store. It can list any shop's script tags, but it can only move code the shop owns. See it: https://sawon.tech/#first-of-march
+- Before you leave: Checks a crew's job photos before they drive off, with no signal. The practice photos are drawn. No crew has used it yet, and it isn't in a store. On an iPhone it runs from the browser. See it: https://sawon.tech/#before-you-leave
+- To the Cent: Follows every Shopify and Amazon sale until it reaches the bank. The rope shop is made up. It hasn't been run on a real shop's files yet. It isn't bookkeeping and changes nothing in anyone's accounts. See it: https://sawon.tech/#to-the-cent
+- Out of Register: Shows where Shopify, Amazon and eBay describe the same product differently. The camping shop is made up. It hasn't been run on a real shop's files yet. It reads English listings, and it changes nothing in a shop by itself. See it: https://sawon.tech/#out-of-register
+- Rule & Receipt: Shopify price rules that check themselves on 30 carts. The paint shop is made up. It hasn't run in a live Shopify store, and it isn't in the App Store. See it: https://sawon.tech/#rule-and-receipt
+- Seventy-five: Cuts Amazon titles to 75 characters without losing a word. The listings are made up until you open your own. It hasn't been connected to a real seller account. See it: https://sawon.tech/#seventy-five
+- As written: Reads a client's brief word by word and shows which photo breaks which sentence. The client is made up and the pots are drawn by code. No studio has used it yet, and it was tested on drawn pots, not real photos. It reads English only. It doesn't judge light, colour or taste. See it: https://sawon.tech/#as-written
+- Order to Rechnung: Turns a shop order into a German e-invoice and holds it against the official rules. The shop, its orders and its customers are made up. No accountant has looked it over, and it isn't tax or legal advice. It isn't a plugin yet and hasn't run in a real shop. Ordinary invoices only: no credit notes, no foreign buyers, no ZUGFeRD. See it: https://sawon.tech/#order-to-rechnung
 
 ## Questions and my answers
 

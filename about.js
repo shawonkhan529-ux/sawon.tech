@@ -11,7 +11,7 @@ document.documentElement.classList.add('js');
 const sheet=new Map(),list=$('#sheet'),copyBtn=$('#sheet-c');
 function note(key,title,text){sheet.set(key,[title,text]);list.replaceChildren(...[...sheet.values()].map(([t,x])=>el('li',{},el('b',{textContent:t}),x)));copyBtn.hidden=false;$('#sheet-n').textContent=''}
 async function copy(text,box,out){let ok=false;try{await navigator.clipboard.writeText(text);ok=true}catch{if(box){box.focus();box.select();try{ok=document.execCommand('copy')}catch{}}}out.textContent=ok?'Copied.':'Your browser did not allow copying. Select the text and copy it yourself.'}
-copyBtn.addEventListener('click',()=>{const t='Check sheet for Shawon, developer (https://sawon.tech/about.html)\n'+new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})+'\n\n'+[...sheet.values()].map(([a,b])=>'- '+a+': '+b).join('\n')+'\n\nI ran these myself in my browser.';
+copyBtn.addEventListener('click',()=>{const t='Check sheet for Shawon, developer (https://sawon.tech/)\n'+new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})+'\n\n'+[...sheet.values()].map(([a,b])=>'- '+a+': '+b).join('\n')+'\n\nI ran these myself in my browser.';
  const a=el('textarea',{value:t,class:'vh'});document.body.append(a);copy(t,a,$('#sheet-n')).then(()=>a.remove())});
 
 /* ---- test 1: the visitor plays the AI, the guard reads each step ---- */

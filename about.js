@@ -170,7 +170,7 @@ new IntersectionObserver(E=>{seen=E.at(-1).isIntersecting;go()},{threshold:.25})
 /* at a glance: press a need, and the best work of that kind stands there large */
 {const {works:GW,needs:GN}=JSON.parse(document.querySelector('#facts').textContent).glance,B=[...document.querySelectorAll('#ndw button')],S=document.querySelector('#stg');
 const mk=(t,p={},...k)=>{const e=document.createElement(t);for(const n in p)n==='class'?e.className=p[n]:n in e?e[n]=p[n]:e.setAttribute(n,p[n]);e.append(...k.filter(Boolean));return e};
-const url=h=>/^(#|http|img\/|samples\/|(form-monitor|mail-guard|bounce-rescue)\.html)/.test(h)?h:(window.SITE_BASE||'./')+h,ln=([t,u],c)=>mk('a',{class:c,href:url(u),textContent:t,...(/^http/.test(u)?{target:'_blank',rel:'noopener'}:{})});
+const url=h=>/^(#|http|img\/|samples\/|(form-monitor|mail-guard|bounce-rescue|receptionist|extra-work)\.html)/.test(h)?h:(window.SITE_BASE||'./')+h,ln=([t,u],c)=>mk('a',{class:c,href:url(u),textContent:t,...(/^http/.test(u)?{target:'_blank',rel:'noopener'}:{})});
 let open=false;
 function stage(n,w,first){open=S.querySelector('.dts')?.open||false;const N=GN[n],X=GW[N.w[w]],b=X.ba,job=N.job;S.style.setProperty('--c','var(--'+N.c+')');
  const send=job?mk('button',{type:'button',class:'pl1',textContent:'I need this too'}):mk('a',{href:'#plan',textContent:'Describe your job'});if(job)send.onclick=()=>{const t=document.querySelector('#pl-in');t.value=job;document.querySelector('#pl-go').click();document.querySelector('#plan').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};

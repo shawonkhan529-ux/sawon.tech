@@ -37,10 +37,12 @@ Facts in plain text: https://sawon.tech/shawon.md
 
 - [Home](https://sawon.tech/): kinds of work, selected work, services, Lab, prices and FAQ
 - [Fixraw case study](https://sawon.tech/fixraw.html): problem, approach and verified result of a live run
-- [All 64 projects](https://sawon.tech/projects.html): every project with its status
+- [All 66 projects](https://sawon.tech/projects.html): every project with its status
 - [Case studies and videos](https://sawon.tech/case-studies.html): screenshots and walkthroughs
 - [VEXOVIX catalog](https://sawon.tech/vexovix.html): 58 products, 45 WordPress block themes, 7 plugins and 6 UI kits
 - [Bounce rescue](https://sawon.tech/bounce-rescue.html): an n8n workflow that finds the right address after a bounce, asks once and sends the mail again
+- [Extra work](https://sawon.tech/extra-work.html): an n8n workflow that compares client mails with the signed scope; tested on stand-ins so far
+- [AI receptionist](https://sawon.tech/receptionist.html): an n8n workflow that takes bookings on Telegram and confirms only what the calendar has saved; tested on stand-ins so far
 - [AI mail guard](https://sawon.tech/mail-guard.html): an n8n workflow that checks every email an AI agent wants to send
 - [Contact form monitor](https://sawon.tech/form-monitor.html): an n8n workflow that checks a contact form until the mail arrives, and names the step that failed
 - [AI automation](https://sawon.tech/ai-automation.html): an n8n workflow to try to break, with its test report

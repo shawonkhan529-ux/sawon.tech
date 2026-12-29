@@ -38,7 +38,7 @@ All projects with their status: https://sawon.tech/projects
 - AI agents and automation, from $40 for one task. Test: a workflow that answers new leads, 12 of 12 cases passed on 26 December 2026, with made-up leads and a stand-in AI service. Bounce rescue was tested with a real Gmail account. A cold email system of four workflows is in use inside Saffat IT.
 - Apps built with AI, from $60 for a small tool or one feature. Test: Fixraw on saffatit.com, 14 December 2026, 14 repairs switched on, 12 confirmed on the live pages, score 77 to 88 by Fixraw itself.
 - AI inside a system a business already runs, from $60 for one feature. Test: the AI mail guard on n8n Cloud with a real Gmail account. AI apps that connect from outside were tested on stand-ins only. Truzelo's connector lets AI assistants check addresses.
-- Monthly care for what is live: an alarm when a step fails, and the same tests again when the AI model or an app behind it changes. Quoted in writing.
+- Monthly care for what is live: an alarm when a step fails, and the same tests again when the AI model or an app behind it changes. From $79 a month for one automation: watched all month, a test run once a month with its report, and up to two hours of small fixes. Bigger work gets its own written price first.
 
 ## Measured results
 

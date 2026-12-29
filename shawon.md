@@ -33,6 +33,13 @@ The products below were built at Saffat IT and belong to Saffat IT and its brand
 
 All projects with their status: https://sawon.tech/projects
 
+## Three AI services, each with a record of what was tested
+
+- AI agents and automation, from $40 for one task. Test: a workflow that answers new leads, 12 of 12 cases passed on 26 December 2026, with made-up leads and a stand-in AI service. Bounce rescue was tested with a real Gmail account. A cold email system of four workflows is in use inside Saffat IT.
+- Apps built with AI, from $60 for a small tool or one feature. Test: Fixraw on saffatit.com, 14 December 2026, 14 repairs switched on, 12 confirmed on the live pages, score 77 to 88 by Fixraw itself.
+- AI inside a system a business already runs, from $60 for one feature. Test: the AI mail guard on n8n Cloud with a real Gmail account. AI apps that connect from outside were tested on stand-ins only. Truzelo's connector lets AI assistants check addresses.
+- Monthly care for what is live: an alarm when a step fails, and the same tests again when the AI model or an app behind it changes. Quoted in writing.
+
 ## Measured results
 
 - Fixraw on saffatit.com, 14 December 2026: score 77 to 88, 12 of 14 fixes confirmed on the live pages. Fixraw gave both scores. https://sawon.tech/fixraw

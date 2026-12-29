@@ -44,39 +44,39 @@ Facts in plain text: https://sawon.tech/shawon.md
 - [Prices](https://sawon.tech/about/pricing): Fixes and automations from $40, tools and extensions from $60, or a monthly white-label developer. Every job gets a written scope and a fixed price first.
 - [Questions](https://sawon.tech/about/questions): Who Shawon is, how white-label work runs, NDAs, prices, working hours and proof, answered in plain words.
 - [Contact](https://sawon.tech/about/contact): Tell me what your client needs. I reply in writing within 6 hours on weekdays, by email or WhatsApp.
-- [Fixraw case study](https://sawon.tech/fixraw.html): problem, approach and verified result of a live run
-- [All 66 projects](https://sawon.tech/projects.html): every project with its status
-- [Case studies and videos](https://sawon.tech/case-studies.html): screenshots and walkthroughs
-- [VEXOVIX catalog](https://sawon.tech/vexovix.html): 58 products, 45 WordPress block themes, 7 plugins and 6 UI kits
-- [Bounce rescue](https://sawon.tech/bounce-rescue.html): an n8n workflow that finds the right address after a bounce, asks once and sends the mail again
-- [Extra work](https://sawon.tech/extra-work.html): an n8n workflow that compares client mails with the signed scope; tested on stand-ins so far
-- [AI receptionist](https://sawon.tech/receptionist.html): an n8n workflow that takes bookings on Telegram and confirms only what the calendar has saved; tested on stand-ins so far
-- [AI mail guard](https://sawon.tech/mail-guard.html): an n8n workflow that checks every email an AI agent wants to send
-- [Contact form monitor](https://sawon.tech/form-monitor.html): an n8n workflow that checks a contact form until the mail arrives, and names the step that failed
-- [AI automation](https://sawon.tech/ai-automation.html): an n8n workflow to try to break, with its test report
+- [Fixraw case study](https://sawon.tech/fixraw): problem, approach and verified result of a live run
+- [All 66 projects](https://sawon.tech/projects): every project with its status
+- [Case studies and videos](https://sawon.tech/case-studies): screenshots and walkthroughs
+- [VEXOVIX catalog](https://sawon.tech/vexovix): 58 products, 45 WordPress block themes, 7 plugins and 6 UI kits
+- [Bounce rescue](https://sawon.tech/bounce-rescue): an n8n workflow that finds the right address after a bounce, asks once and sends the mail again
+- [Extra work](https://sawon.tech/extra-work): an n8n workflow that compares client mails with the signed scope; tested on stand-ins so far
+- [AI receptionist](https://sawon.tech/receptionist): an n8n workflow that takes bookings on Telegram and confirms only what the calendar has saved; tested on stand-ins so far
+- [AI mail guard](https://sawon.tech/mail-guard): an n8n workflow that checks every email an AI agent wants to send
+- [Contact form monitor](https://sawon.tech/form-monitor): an n8n workflow that checks a contact form until the mail arrives, and names the step that failed
+- [AI automation](https://sawon.tech/ai-automation): an n8n workflow to try to break, with its test report
 
 ## Services
 
-- [White-label n8n developer](https://sawon.tech/n8n-developer.html): n8n workflows with AI, built or repaired under the agency's brand, each with a test report, from $40
-- [SaaS MVP developer](https://sawon.tech/saas-mvp-developer.html): accounts, plans, billing, an API and an admin panel, put online and handed over; a feature from $60, a small app from $120
-- [White-label Chrome extension developer](https://sawon.tech/chrome-extension-developer.html): Manifest V3 extensions with side panels, page checks and AI, from $60
-- [White-label WordPress developer](https://sawon.tech/white-label-wordpress-developer.html): block themes, custom plugins, Elementor pages and fixes under the agency's brand, a fix from $40
+- [White-label n8n developer](https://sawon.tech/n8n-developer): n8n workflows with AI, built or repaired under the agency's brand, each with a test report, from $40
+- [SaaS MVP developer](https://sawon.tech/saas-mvp-developer): accounts, plans, billing, an API and an admin panel, put online and handed over; a feature from $60, a small app from $120
+- [White-label Chrome extension developer](https://sawon.tech/chrome-extension-developer): Manifest V3 extensions with side panels, page checks and AI, from $60
+- [White-label WordPress developer](https://sawon.tech/white-label-wordpress-developer): block themes, custom plugins, Elementor pages and fixes under the agency's brand, a fix from $40
 
 ## Blog
 
 - [Blog](https://sawon.tech/blog/): practical articles from his own work, with tested code
-- [How to validate AI output in n8n and add human approval](https://sawon.tech/blog/validate-ai-output-n8n.html): Four checks around an LLM in n8n, a person for the unclear cases, and five fixes before it goes live. Tested by breaking it: 14 cases, free workflows to copy.
-- [How to calculate idle time in employee tracking software](https://sawon.tech/blog/idle-time-employee-tracking-software.html): How to count idle time, app usage and gaps so the hours add up and stay fair to the person. With tested code, from an attendance system used every working day.
-- [Email verification results: what valid, catch-all and unknown mean](https://sawon.tech/blog/email-verification-results-explained.html): What valid, invalid, catch-all and unknown mean in an email verifier, what to do with each one, and the rule behind the labels, from the person who built one.
-- [MCP tool design: 6 rules so AI assistants pick the right tool](https://sawon.tech/blog/mcp-tool-design.html): Why Claude or ChatGPT picks the wrong tool on an MCP server, and six rules for names, descriptions, limits and answers that fix it. With a small tested server.
-- [How to stop duplicate webhooks, orders and form entries](https://sawon.tech/blog/stop-duplicate-webhooks.html): You can't stop a webhook from arriving twice, but you can make the second one harmless: one event ID and one database rule. Tested code for apps, webhooks and n8n.
-- [How to check product photos for a white background and size](https://sawon.tech/blog/product-photo-white-background-check.html): Three checks that catch refused product photos before upload: white background, the 85% size rule and centring. Plain JavaScript, and the photo stays on the computer.
-- [WooCommerce checkout validation not working? Check the block](https://sawon.tech/blog/woocommerce-checkout-block-validation.html): The WooCommerce Checkout block never calls the classic validation hook. How to tell which checkout a shop uses, code for both, and why an outage must not stop orders.
-- [Chrome extension permissions: how to ask for less](https://sawon.tech/blog/chrome-extension-permissions.html): Avoid the "all websites" warning: activeTab for one page, optional access for one site, and storage that survives a stopped worker. Tested Manifest V3 code.
-- [Can ChatGPT read your website? Check what AI crawlers get](https://sawon.tech/blog/can-ai-crawlers-read-your-website.html): Many AI crawlers run no JavaScript, so text added by a script is missing for them. A one-minute check with a free script, and what it found on my own site.
-- [How to check a Reel, Short or TikTok video before you post it](https://sawon.tech/blog/check-vertical-video-before-posting.html): Black frames, quiet sound, wrong shape: seven faults a free FFmpeg script finds in a vertical video before the client does, and four that need your eyes.
-- [How to quality check a batch of product photos before delivery](https://sawon.tech/blog/product-photo-batch-quality-check.html): Missing photos, wrong names, damaged files and copies: a read-only Python script that compares a folder with the client's order before you deliver it.
-- [WordPress block themes for clients: easy to edit, hard to break](https://sawon.tech/blog/wordpress-block-theme-client-editing.html): Decide what a client can change in WordPress: one brand colour in theme.json, a few text sizes, and patterns locked to their content. Tested sample theme.
+- [How to validate AI output in n8n and add human approval](https://sawon.tech/blog/validate-ai-output-n8n): Four checks around an LLM in n8n, a person for the unclear cases, and five fixes before it goes live. Tested by breaking it: 14 cases, free workflows to copy.
+- [How to calculate idle time in employee tracking software](https://sawon.tech/blog/idle-time-employee-tracking-software): How to count idle time, app usage and gaps so the hours add up and stay fair to the person. With tested code, from an attendance system used every working day.
+- [Email verification results: what valid, catch-all and unknown mean](https://sawon.tech/blog/email-verification-results-explained): What valid, invalid, catch-all and unknown mean in an email verifier, what to do with each one, and the rule behind the labels, from the person who built one.
+- [MCP tool design: 6 rules so AI assistants pick the right tool](https://sawon.tech/blog/mcp-tool-design): Why Claude or ChatGPT picks the wrong tool on an MCP server, and six rules for names, descriptions, limits and answers that fix it. With a small tested server.
+- [How to stop duplicate webhooks, orders and form entries](https://sawon.tech/blog/stop-duplicate-webhooks): You can't stop a webhook from arriving twice, but you can make the second one harmless: one event ID and one database rule. Tested code for apps, webhooks and n8n.
+- [How to check product photos for a white background and size](https://sawon.tech/blog/product-photo-white-background-check): Three checks that catch refused product photos before upload: white background, the 85% size rule and centring. Plain JavaScript, and the photo stays on the computer.
+- [WooCommerce checkout validation not working? Check the block](https://sawon.tech/blog/woocommerce-checkout-block-validation): The WooCommerce Checkout block never calls the classic validation hook. How to tell which checkout a shop uses, code for both, and why an outage must not stop orders.
+- [Chrome extension permissions: how to ask for less](https://sawon.tech/blog/chrome-extension-permissions): Avoid the "all websites" warning: activeTab for one page, optional access for one site, and storage that survives a stopped worker. Tested Manifest V3 code.
+- [Can ChatGPT read your website? Check what AI crawlers get](https://sawon.tech/blog/can-ai-crawlers-read-your-website): Many AI crawlers run no JavaScript, so text added by a script is missing for them. A one-minute check with a free script, and what it found on my own site.
+- [How to check a Reel, Short or TikTok video before you post it](https://sawon.tech/blog/check-vertical-video-before-posting): Black frames, quiet sound, wrong shape: seven faults a free FFmpeg script finds in a vertical video before the client does, and four that need your eyes.
+- [How to quality check a batch of product photos before delivery](https://sawon.tech/blog/product-photo-batch-quality-check): Missing photos, wrong names, damaged files and copies: a read-only Python script that compares a folder with the client's order before you deliver it.
+- [WordPress block themes for clients: easy to edit, hard to break](https://sawon.tech/blog/wordpress-block-theme-client-editing): Decide what a client can change in WordPress: one brand colour in theme.json, a few text sizes, and patterns locked to their content. Tested sample theme.
 
 ## Live products he built
 

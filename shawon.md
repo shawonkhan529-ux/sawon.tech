@@ -20,7 +20,7 @@ The products below were built at Saffat IT and belong to Saffat IT and its brand
 
 | Build | What it is | Status | Check it |
 |---|---|---|---|
-| Bounce rescue | n8n workflow, 48 steps: finds why a mail bounced, finds a better address, asks a person, sends again | Built, can be tried on the page | https://sawon.tech/bounce-rescue.html |
+| Bounce rescue | n8n workflow, 48 steps: finds why a mail bounced, finds a better address, asks a person, sends again | Built, can be tried on the page | https://sawon.tech/bounce-rescue |
 | Truzelo | Email verification SaaS with accounts, plans, an API and a connector for AI assistants | Live | https://truzelo.com |
 | Fixraw | SaaS that audits a website, applies fixes and checks the live pages again | Live | https://fixraw.com |
 | ColorVix Photo Checker | Free product photo checker with more than 25 checks | Live | https://colorvix.com/photo-checker/ |
@@ -28,16 +28,16 @@ The products below were built at Saffat IT and belong to Saffat IT and its brand
 | VEXOVIX | Store with 45 WordPress block themes, 7 plugins, 6 UI kits | Live | https://vexovix.com |
 | ColorVix landing page | Interactive sales page with a retouch lab | Live | https://colorvix.com/landing/ |
 | NOORAIA | Online store with 211 products | Live | https://nooraia.com |
-| Truzelo for Chrome | Manifest V3 extension | Live in the Chrome Web Store | https://sawon.tech/blog/chrome-extension-permissions.html |
-| SAFFAT Attendance | Windows apps, browser portal and Android app for one company | In daily use, not open to the public | https://sawon.tech/blog/idle-time-employee-tracking-software.html |
+| Truzelo for Chrome | Manifest V3 extension | Live in the Chrome Web Store | https://sawon.tech/blog/chrome-extension-permissions |
+| SAFFAT Attendance | Windows apps, browser portal and Android app for one company | In daily use, not open to the public | https://sawon.tech/blog/idle-time-employee-tracking-software |
 
-All projects with their status: https://sawon.tech/projects.html
+All projects with their status: https://sawon.tech/projects
 
 ## Measured results
 
-- Fixraw on saffatit.com, 14 December 2026: score 77 to 88, 12 of 14 fixes confirmed on the live pages. Fixraw gave both scores. https://sawon.tech/fixraw.html
-- sawon.tech projects page, 27 December 2026: 663 words in the HTML before, 3,638 after the lists were written into it. https://sawon.tech/blog/can-ai-crawlers-read-your-website.html
-- n8n lead workflow, 26 December 2026: ten copies of one lead led to 8 approval requests before the repair and 1 after it. 12 of 12 test cases passed after a repair. The test used made-up leads and a stand-in AI service. https://sawon.tech/ai-automation.html
+- Fixraw on saffatit.com, 14 December 2026: score 77 to 88, 12 of 14 fixes confirmed on the live pages. Fixraw gave both scores. https://sawon.tech/fixraw
+- sawon.tech projects page, 27 December 2026: 663 words in the HTML before, 3,638 after the lists were written into it. https://sawon.tech/blog/can-ai-crawlers-read-your-website
+- n8n lead workflow, 26 December 2026: ten copies of one lead led to 8 approval requests before the repair and 1 after it. 12 of 12 test cases passed after a repair. The test used made-up leads and a stand-in AI service. https://sawon.tech/ai-automation
 
 ## How Shawon decides
 

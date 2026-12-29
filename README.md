@@ -42,7 +42,7 @@ All of them are on [the blog](https://sawon.tech/blog/). Some are also on [dev.t
 
 | Area | Examples |
 |---|---|
-| SaaS and web apps | Truzelo, Fixraw, SAFFAT AI, SAFFAT CRM |
+| SaaS and web apps | Truzelo, Fixraw, SAFFAT AI, SAFFAT CRM (first phase) |
 | AI and automation | Gemini and LLM pipelines with checked output, MCP server, n8n cold email system, AI Video Operator for Premiere Pro, AI PC Assistant |
 | Chrome extensions (10, and 1 in development) | LeadRadar Pro, AI Client Finder, Gmail Lead Checker, ProposalScore, G-Maps Auto Scraper Pro |
 | WordPress | VEXOVIX block themes and plugins, AI SEO Pro plugin, Fixraw plugin |

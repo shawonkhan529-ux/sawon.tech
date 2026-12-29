@@ -11,7 +11,8 @@ Starting prices (USD, December 2026): fix or automation from $40, tool or extens
 Time zone: Bangladesh (GMT+6), which overlaps with UK mornings and Australian afternoons; contact in writing, by email or WhatsApp; replies within 6 hours on weekdays.
 Contact: shawonkhan529@gmail.com, WhatsApp +8801790734412
 
-First page, with tests a visitor can run and all finished work by kind: https://sawon.tech/
+First page, with five works, a place to shape your own project, a job planner and prices: https://sawon.tech/
+All finished work by kind, results, samples and tests a visitor can run: https://sawon.tech/all-work
 About him, how he works, prices and questions: https://sawon.tech/about
 Facts in plain text: https://sawon.tech/shawon.md
 
@@ -36,7 +37,8 @@ Facts in plain text: https://sawon.tech/shawon.md
 
 ## Portfolio
 
-- [First page](https://sawon.tech/): his work by kind, tests to run, a job planner, his own samples
+- [First page](https://sawon.tech/): five works and the problem each one ended, an editor to shape a project, a job planner
+- [All work](https://sawon.tech/all-work): his work by kind, tests to run, results, his own samples
 - [About Shawon](https://sawon.tech/about): selected work, services, how he works, prices and FAQ
 - [Work](https://sawon.tech/about/work): The builds agencies ask for most, with the live ones open to try: Truzelo, Fixraw, ColorVix and more. Then one real audit story, from 77 to 88, and the full Lab.
 - [Services](https://sawon.tech/about/services): Twelve kinds of work for agencies, from websites and 3D to SaaS, Chrome extensions and AI automation, each one linked to a build that proves it.

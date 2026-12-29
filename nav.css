@@ -10,6 +10,8 @@
 #sitehead .sh-nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:3px;border-radius:2px;background:#ff5b3e}
 #sitehead .sh-cta{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:44px;margin:0;padding:0 18px;border-radius:12px;background:#ff5b3e;color:#141216;font-weight:600;font-size:15.5px;line-height:1}
 #sitehead .sh-cta:hover{background:#ff7a61}
+#sitehead .sh-own{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:44px;margin:0 -12px 0 0;padding:0 16px;border:2px solid #ffc83d;border-radius:12px;color:#ffc83d;font-weight:600;font-size:15.5px;line-height:1;white-space:nowrap}
+#sitehead .sh-own:hover{background:#ffc83d;color:#141216}
 #sitehead .sh-menu{display:none;position:relative}
 #sitehead .sh-menu summary{list-style:none;cursor:pointer;min-height:44px;padding:0 14px;display:flex;align-items:center;font-weight:600;border:2px solid #6b6673;border-radius:12px}
 #sitehead .sh-menu summary::-webkit-details-marker{display:none}
@@ -18,9 +20,14 @@
 #sitehead .sh-menu div a:hover,#sitehead .sh-menu div a[aria-current]{background:#f1f0f4}
 #sitehead .sh-menu div a.sh-go{margin-top:6px;background:#ff5b3e}
 #sitehead :focus-visible{outline:3px solid #5aa9ff;outline-offset:3px;border-radius:6px}
-@media(max-width:1079px){#sitehead .sh-nav,#sitehead .sh-cta{display:none}#sitehead .sh-menu{display:block}}
+@media(max-width:1199px){#sitehead .sh-nav,#sitehead .sh-cta{display:none}#sitehead .sh-menu{display:block}#sitehead .sh-own{margin-left:auto}}
 @media(max-width:760px){#sitehead .sh-in{width:calc(100% - 36px);height:66px}#sitehead .sh-logo svg{height:35px!important}}
 @media print{#sitehead{position:static}}
 footer nav .logos{display:flex;flex-wrap:wrap;gap:12px 26px;flex:1 0 100%;margin-top:10px}
 footer nav .logos a{display:inline-flex;align-items:center;gap:10px;min-height:36px}
 footer nav .logos img{box-sizing:border-box;width:34px;height:34px;padding:4px;border-radius:9px;background:#fff;object-fit:contain;flex:none}
+@media(max-width:344px){#sitehead .sh-own{display:none}}
+@media(max-width:480px){#sitehead .sh-in{gap:20px}#sitehead .sh-own{padding:0 12px;font-size:15px}#sitehead .sh-menu summary{padding:0 12px;font-size:15px}#sitehead .sh-logo svg{height:clamp(24px,7.4vw,32px)!important}}
+.brl{position:absolute;left:0;top:0;width:220px;height:220px;border-radius:50%;pointer-events:none;z-index:30;background:radial-gradient(closest-side,rgba(255,250,236,.62),rgba(255,240,205,.26) 38%,rgba(255,236,190,0) 72%)}.brd,.brw{position:absolute;left:0;top:0;z-index:30;pointer-events:none}.brd{will-change:transform;background-repeat:no-repeat}.brw i{position:absolute;font:700 34px/1 Bricolage,Instrument,system-ui,sans-serif;opacity:0;white-space:pre}
+footer .crd{margin-top:14px;font-size:14px;line-height:1.5;opacity:.85}footer .crd a{color:inherit}
+@media(max-width:374px){#sitehead .sh-own{padding:0 8px;font-size:14px}}

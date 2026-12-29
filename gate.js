@@ -6,23 +6,19 @@
 const SHOW=[
 {f:'fixraw',k:[.25,.84,.56],B:[791,355,121,39,19],a:'Audit started',P:[[128,46,122,50,10,40],[1032,52,120,40,20,90],[1125,504,118,29,14,70],[372,350,412,48,14,46],[30,556,724,216,14,34],[786,556,440,214,14,60]],
  c:'@audit.onclick = ^async () => {\n  ^const page = ^await open(address)\n  ^const faults = check(page)\n  show(faults, page.score)\n}\n\n^function check(page) {\n  ^return rules.filter(r =>\n    !r.holds(page))\n}',b:'<^button>\n  Audit website\n</^button>\n\n@button {\n  color: ~#04140c;\n  background:\n    ~#41d68a;\n}'},
-{f:'nooraia',k:[.80,.42,.62],B:[837,686,400,50,9],a:'Look added',P:[[100,10,212,54,8,40],[1030,20,175,34,10,80],[837,88,107,28,14,60],[843,308,112,176,8,100],[968,308,134,112,8,70],[1133,322,74,162,8,110],[272,82,262,650,14,46],[545,176,196,430,14,70]],
- c:'@look.onclick = ^async () => {\n  ^const items = look.inStock()\n  ^const cart = ^await add(items)\n  show(cart.total)\n}\n\n^async ^function add(items) {\n  ^for (^const i ^of items)\n    ^await cart.put(i.id, i.size)\n}',b:'<^button>\n  Complete\n  the look\n</^button>\n\n@button {\n  color: ~#ffffff;\n  background:\n    ~#1c1d1f;\n}'},
+{f:'truzelo',k:[.50,.48,1],B:[284,418,147,38,8],a:'List checked',P:[[22,18,172,46,8,40],[1052,22,220,40,12,80],[296,230,772,172,10,46],[1150,256,128,96,12,90],[445,421,62,32,15,70],[296,488,980,60,10,50],[284,632,124,84,12,70]],
+ c:'@verify.onclick = ^async () => {\n  ^const list = lines(box.value)\n  ^const known = ^await ask(list)\n  show(known)\n}\n\n^async ^function ask(list) {\n  ^for (^const mail ^of list)\n    known.push(\n      ^await server.reaches(mail))',b:'<^button>\n  Start\n  verifying\n</^button>\n\n@button {\n  color: ~#ffffff;\n  background:\n    ~#3a34d6;\n}'},
 {f:'photo',k:[1,.62,.22],B:[272,305,151,32,6],a:'Photo checked',P:[[14,14,104,24,6,40],[1165,13,96,31,8,90],[14,74,198,60,10,60],[1040,182,194,148,12,90],[242,472,194,84,10,46],[656,472,192,84,10,70],[864,472,188,84,10,50],[1068,472,190,84,10,80]],
  c:'@check.onclick = ^async () => {\n  ^const photo = ^await read(file)\n  ^const faults = measure(photo)\n  show(faults, photo)\n}\n\n^function measure(p) {\n  ^return [edges(p), light(p),\n    colour(p), size(p)].flat()\n}',b:'<^button>\n  Check your\n  images\n</^button>\n\n@button {\n  color: ~#2b1502;\n  background:\n    ~#f7922d;\n}'},
-{f:'vexovix',k:[.62,.58,1],B:[75,643,208,53,26],a:'Store opened',P:[[74,22,178,48,10,40],[1040,28,112,36,12,80],[296,643,191,53,26,60],[640,84,372,330,14,60],[400,24,230,40,10,46],[1010,60,240,330,14,100]],
- c:'@browse.onclick = ^async () => {\n  ^const list = ^await themes.all()\n  ^const mine = list.filter(fits)\n  show(mine)\n}\n\n^function fits(theme) {\n  ^return theme.kind === wanted\n    && theme.demo.isLive\n}',b:'<^button>\n  Browse\n  the store\n</^button>\n\n@button {\n  color: ~#111318;\n  background:\n    ~#ffffff;\n}'},
 {f:'video',k:[1,.80,.45],B:[317,544,241,45,22],a:'Video checked',P:[[316,14,172,46,8,40],[1176,18,100,38,14,90],[1040,158,236,474,24,70],[950,230,74,72,12,110],[806,546,92,42,18,60],[318,610,350,54,10,40]],
  c:'@check.onclick = ^async () => {\n  ^const clip = ^await read(video)\n  ^const holds = watch(clip)\n  show(holds.score, holds.why)\n}\n\n^function watch(clip) {\n  ^const first = clip.cut(0, 3)\n  ^return score(first, clip.sound)\n}',b:'<^button>\n  Check and fix\n  my video\n</^button>\n\n@button {\n  color: ~#23180a;\n  background:\n    ~#e5c07f;\n}'},
-{f:'landing',k:[1,.40,.28],B:[50,645,193,48,4],a:'Photos received',P:[[48,14,212,42,8,40],[1130,14,100,38,4,90],[660,214,474,280,16,70],[356,368,56,56,28,110],[344,14,430,38,14,46]],
- c:'@send.onclick = ^async () => {\n  ^const photos = [...picker.files]\n  ^const job = ^await upload(photos)\n  show(job.number)\n}\n\n^async ^function upload(list) {\n  ^const form = ^new FormData()\n  list.forEach(p =>\n    form.append("photo", p))',b:'<^button>\n  Try 2-5\n  images free\n</^button>\n\n@button {\n  color: ~#ffffff;\n  background:\n    ~#e9432f;\n}'},
-{f:'truzelo',k:[.50,.48,1],B:[284,418,147,38,8],a:'List checked',P:[[22,18,172,46,8,40],[1052,22,220,40,12,80],[296,230,772,172,10,46],[1150,256,128,96,12,90],[445,421,62,32,15,70],[296,488,980,60,10,50],[284,632,124,84,12,70]],
- c:'@verify.onclick = ^async () => {\n  ^const list = lines(box.value)\n  ^const known = ^await ask(list)\n  show(known)\n}\n\n^async ^function ask(list) {\n  ^for (^const mail ^of list)\n    known.push(\n      ^await server.reaches(mail))',b:'<^button>\n  Start\n  verifying\n</^button>\n\n@button {\n  color: ~#ffffff;\n  background:\n    ~#3a34d6;\n}'}];
+{f:'vexovix',k:[.62,.58,1],B:[75,643,208,53,26],a:'Store opened',P:[[74,22,178,48,10,40],[1040,28,112,36,12,80],[296,643,191,53,26,60],[640,84,372,330,14,60],[400,24,230,40,10,46],[1010,60,240,330,14,100]],
+ c:'@browse.onclick = ^async () => {\n  ^const list = ^await themes.all()\n  ^const mine = list.filter(fits)\n  show(mine)\n}\n\n^function fits(theme) {\n  ^return theme.kind === wanted\n    && theme.demo.isLive\n}',b:'<^button>\n  Browse\n  the store\n</^button>\n\n@button {\n  color: ~#111318;\n  background:\n    ~#ffffff;\n}'}];
 const $=q=>document.querySelector(q),root=$('#gate'),cv=root.querySelector('canvas'),still=root.querySelector('.still'),pic=still.querySelector('img'),L=[...document.querySelectorAll('#gts>li')],LB=[...root.querySelectorAll('.glb')],stop=$('#gstop'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const N=SHOW.length,mod=a=>((a%N)+N)%N,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,t)=>a+(b-a)*t,io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},settle=x=>{x=cl(x);return 1-Math.pow(1-x,3)*Math.cos(x*4)},src=i=>`img/about/h-${SHOW[i].f}.webp`;
-let now=0;const say=i=>{now=i;L.forEach((x,j)=>{x.classList.toggle('now',i===j);x.inert=i!==j})};say(0);
+let now=0;const say=i=>{now=i;L.forEach((x,j)=>{x.classList.toggle('now',i===j);x.firstElementChild.setAttribute('aria-pressed',i===j)})};say(0);
 let gl=null;try{gl=cv.getContext('webgl2',{antialias:true,alpha:true,powerPreference:'high-performance'})}catch{}
-if(!gl){root.classList.add('off');const go=d=>{say(mod(now+d));pic.src=src(now)};$('#gprev').onclick=()=>go(-1);$('#gnext').onclick=()=>go(1);stop.hidden=true}else{
+if(!gl){root.classList.add('off');L.forEach((x,i)=>x.firstElementChild.onclick=()=>{say(i);pic.src=src(i)});stop.hidden=true}else{
 /* ---- one shape for every part: a slab with round corners and a turned edge; its size is set in the shader */
 const V=[],I=[];{const SEG=8,ring=[];for(let c=0;c<4;c++)for(let i=0;i<=SEG;i++){const a=(c+i/SEG)*Math.PI/2;ring.push([[1,-1,-1,1][c],[1,1,-1,-1][c],Math.cos(a),Math.sin(a)])}
  const prof=[];for(let i=0;i<4;i++){const a=i*Math.PI/6;prof.push([1-Math.sin(a),-(1-Math.cos(a)),0,Math.sin(a),Math.cos(a)])}for(let i=3;i>=0;i--){const a=i*Math.PI/6;prof.push([1-Math.sin(a),1-Math.cos(a),1,Math.sin(a),-Math.cos(a)])}
@@ -114,10 +110,10 @@ function size(){const b=cv.getBoundingClientRect(),r=still.getBoundingClientRect
  shut={x:r.left-b.left+r.width/2,y:r.top-b.top+r.height/2,s:r.width/1328};
  Object.assign(open,phone&&HH/W>.98?{yaw:-.40,pitch:.62,gap:560}:{yaw:-.50,pitch:.52,gap:420});
  const m=rot(open.yaw,open.pitch),v={x:0,y:0,s:1};let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(let i=0;i<4;i++)for(const X of[-664,664])for(const Y of[-424,424]){const[a,c]=spot(m,[X,Y,Z[i]-i*open.gap],v);x0=Math.min(x0,a);x1=Math.max(x1,a);y0=Math.min(y0,c);y1=Math.max(y1,c)}
- tight=phone?HH/W<=.98:HH<470;root.classList.toggle('tight',tight);const left=r.left-b.left,right=left+r.width,A=phone?[HH/W>.98?60:104,W-6,31,HH-4]:[left+74,Math.min(W-10,left+still.parentNode.clientWidth*0+Math.max(r.width,colW())+26),28,HH-14];
+ tight=phone?HH/W<=.98:HH<470;root.classList.toggle('tight',tight);const left=r.left-b.left,right=left+r.width,A=phone?[HH/W>.98?60:104,W-6,31,HH-4]:[left+6,Math.min(W-10,left+still.parentNode.clientWidth*0+Math.max(r.width,colW())+26),28,HH-14];
  open.s=Math.min((A[1]-A[0])/(x1-x0),(A[3]-A[2])/(y1-y0));open.x=(A[0]+A[1])/2-open.s*(x0+x1)/2;open.y=(A[2]+A[3])/2-open.s*(y0+y1)/2;
  if(was!==phone&&srvT){slots.forEach(s=>s.i=-1);const[c,d]=server();fill(srvT,c);fill(srvH,d);prep(cur)}}
-const colW=()=>{const g=root.querySelector('.gin').getBoundingClientRect(),r=still.getBoundingClientRect();return g.left-r.left-50};
+const colW=()=>{const g=$('.hs').getBoundingClientRect(),r=still.getBoundingClientRect();return g.left-r.left-50};
 /* ---- one round: it stands, comes apart, answers one press, and turns shut into the next */
 const TA=.7,TB=1.32,TC=3.15,TD=3.87;let t=0,dir=1,from=1,swapped=false,run=!calm,seen=true,ready=false,raf=0,last=0,mx=0,my=0,px=0,py=0,want=0;
 const S={};function state(){let o=[0,0,0,0],e=0,yaw=0,pitch=0,ck=-1;
@@ -156,17 +152,17 @@ function draw(){const s=state(),q=SHOW[cur],sl=prep(cur),K=q.k,m=rot(s.yaw+mx*.1
  const deep=back-z[3];if(deep>90)for(const[x,y]of[[-636,396],[-636,-396],[636,-396],[636,396]])slab(x>0&&y>0?6:5,x,y,back,x>0&&y>0?9:7,x>0&&y>0?9:7,x>0&&y>0?9:7,deep,1);
  if(pow&&deep>90){const p=spot(m,[636,396,go],v),w=(D-p[2]),n=((D+5400)*w-2*(D+5000)*400)/(D+4600)/w,r=70*v.s*2.2;gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.disable(gl.CULL_FACE);gl.depthMask(false);light(p[0],p[1],r,r,K,.95,n-.012);gl.depthMask(true);gl.disable(gl.BLEND)}
  /* the names of the layers */
- const show=calm?1:cl((s.o[0]-.8)*6)*(t<TC?1:0),on=c>8||calm?-1:c<.46?0:c<.62?1:c<.88?2:c<1.2?3:0;wide=LB.map(e=>e.offsetWidth);LB.forEach((e,i)=>{const p=spot(m,[-664,i?424:-424,z[i]],v);e.style.opacity=show*(on<0||on===i?1:.5);e.classList.toggle('on',on===i);const w=wide[i];e.style.transform=phone&&!i?`translate(${Math.max(8,p[0]-14)}px,${p[1]+9}px)`:`translate(${Math.max(8,p[0]-(phone?6:16)-w)}px,${p[1]+(tight&&i===1?15:phone?0:8)}px) translateY(-100%)`})}
+ const show=calm?1:cl((s.o[0]-.8)*6)*(t<TC?1:0),on=c>8||calm?-1:c<.46?0:c<.62?1:c<.88?2:c<1.2?3:0;wide=LB.map(e=>e.offsetWidth);LB.forEach((e,i)=>{const p=spot(m,[-664,i?424:-424,z[i]],v);e.style.opacity=show*(on<0||on===i?1:.5);e.classList.toggle('on',on===i);const w=wide[i];e.style.transform=!i?`translate(${Math.max(8,p[0]-14)}px,${p[1]+9}px)`:`translate(${Math.max(8,p[0]-(phone?6:16)-w)}px,${p[1]+(tight&&i===1?15:phone?0:8)}px) translateY(-100%)`})}
 /* ---- time */
-const next=()=>mod(cur+dir),turn=d=>{want=0;dir=d;const s=state();from=t<TC?s.e:0;if(calm){if(T[next()]?.ok){cur=next();say(cur);prep(cur);draw()}else{load(next(),()=>turn(d))}return}if(!T[next()]?.ok){want=d;load(next());return}t=TC;swapped=false};
-function step(dt){const ez=Math.min(1,dt*9);mx+=(px-mx)*ez;my+=(py-my)*ez;if(want&&T[mod(cur+want)]?.ok)turn(want);
+let aim=-1,pend=-1;const next=()=>aim>=0?aim:mod(cur+dir),turn=d=>{want=0;dir=d;const s=state();from=t<TC?s.e:0;if(calm){if(T[next()]?.ok){cur=next();say(cur);prep(cur);draw()}else{load(next(),()=>turn(d))}return}if(!T[next()]?.ok){want=d;load(next());return}t=TC;swapped=false};
+function step(dt){const ez=Math.min(1,dt*9);mx+=(px-mx)*ez;my+=(py-my)*ez;if(want&&T[mod(cur+want)]?.ok)turn(want);if(pend>=0&&t<TC&&T[pend]?.ok){aim=pend;pend=-1;turn(aim>cur?1:-1)}
  const still_=!run&&t>=TB&&t<TC&&t+dt>=TC;if(still_){t=TC-.001;return Math.abs(px-mx)+Math.abs(py-my)>.002}
  if(t<TC&&t+dt>=TC){if(!T[mod(cur+1)]?.ok){load(mod(cur+1));t=TC-.001;return true}dir=1;from=1;swapped=false}
- t+=dt;if(t>=TC&&!swapped&&t>TC+(TD-TC)*.44){swapped=true;cur=next();say(cur);prep(cur);setTimeout(()=>{load(mod(cur+1));load(mod(cur+2))},60)}if(t>=TD){t=0;setTimeout(()=>{const n=mod(cur+1);if(ready&&t<TA)prep(n)},30)}return true}
+ t+=dt;if(t>=TC&&!swapped&&t>TC+(TD-TC)*.44){swapped=true;cur=next();aim=-1;say(cur);prep(cur);setTimeout(()=>{load(mod(cur+1));load(mod(cur+2))},60)}if(t>=TD){t=0;setTimeout(()=>{const n=mod(cur+1);if(ready&&t<TA)prep(n)},30)}return true}
 let slow=.016,frames=0;function tick(n){raf=0;const raw=(n-last)/1000||0;last=n;if(raw>.002&&raw<1){slow=slow*.85+raw*.15;if(++frames>14&&slow>.034&&sharp>.5){sharp*=.75;frames=0;slow=.02;size()}}const busy=step(Math.min(.25,raw));draw();if(busy&&seen&&!document.hidden)kick()}
 function kick(){if(!raf&&ready&&!calm)raf=requestAnimationFrame(tick);else if(calm&&ready)draw()}
 const wake=()=>{if(!raf)last=performance.now();kick()};
-$('#gprev').onclick=()=>{turn(-1);wake()};$('#gnext').onclick=()=>{turn(1);wake()};
+L.forEach((x,i)=>x.firstElementChild.onclick=()=>{if(i===cur&&t<TC)return;if(calm){const f=()=>{cur=i;say(i);prep(i);draw()};T[i]?.ok?f():load(i,f);return}pend=i;load(i);wake()});
 /* pausing leaves it open, so there is something to look at */
 stop.hidden=calm;stop.onclick=()=>{run=!run;stop.textContent=run?'Pause':'Play';if(run&&t>TC-.01&&t<TC){t=TC-.002}wake()};
 let x0=null,y0=0,done=false;cv.addEventListener('pointerdown',e=>{if(e.button)return;x0=e.clientX;y0=e.clientY;done=false});
